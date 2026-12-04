@@ -11,7 +11,7 @@ role: Scientist in Astrophysics
 # Organizations/Affiliations to show in About widget
 organizations:
 - name: USRA/STI
-  url: https://sti.usra.edu/
+  url: https://sti.usra.edu/personnel/ashkbiz-danehkar-phd/
 
 # Short bio (displayed in user profile at end of posts)
 bio: Observational, theoretical, and computational astrophysics, scientific software, and AI for astronomy.
