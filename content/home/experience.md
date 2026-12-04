@@ -28,7 +28,7 @@ experience:
     location: Huntsville, AL
     date_start: '2025-06-01'
     date_end: ''
-    description: Support NASA's Interagency Implementation and Advanced Concepts Team (IMPACT).
+    description: Computational astrophysics, scientific software development, AI-assisted modernization of astrophysical codes, and development and evaluation of astronomical AI agents in support of NASA IMPACT.
     
   - title: Research Scientist
     company: Eureka Scientific
@@ -36,7 +36,7 @@ experience:
     location: Oakland, CA
     date_start: '2022-04-01'
     date_end: '2025-05-31'
-    description: Black hole spin measurements and X-ray reflection modeling of accretion disks.
+    description: NASA-funded research on supermassive black hole spins, relativistic accretion-disk reflection, X-ray variability in AGN, and tidal disruption events.
     
   - title: Research Fellow
     company: University of Michigan
@@ -44,7 +44,7 @@ experience:
     location: Ann Arbor, MI
     date_start: '2019-01-01'
     date_end: '2021-12-31'
-    description: Hydrodynamic simulations and photoionization modeling of superwinds and superbubbles.
+    description: Hydrodynamic simulations, nonequilibrium photoionization modeling, and multiwavelength diagnostics of galactic superwinds, superbubbles, and stellar feedback.
     
   - title: Postdoctoral Fellow
     company: Harvard-Smithsonian Center for Astrophysics
@@ -52,7 +52,7 @@ experience:
     location: Cambridge, MA
     date_start: '2015-09-01'
     date_end: '2018-08-31'
-    description: X-ray spectral data analysis and photoionization modeling of X-ray outflows of Seyfert I AGN.
+    description: High-resolution X-ray spectroscopy and photoionization modeling of ultrafast outflows in AGN and accreting compact objects, together with scientific software development.
     
 #  - title: PhD Student
 #    company: Macquarie University

@@ -48,7 +48,7 @@ local_business_type = ""
 org_name = ""
 
 # Description for social sharing and search engines. If undefined, superuser role is used in place.
-description = ""
+description = "Ashkbiz Danehkar, astrophysicist and Scientist at USRA. Research in black holes, high-energy astrophysics, galactic feedback, computational astrophysics, scientific software, and AI for astronomy."
 
 ############################
 ## Site Features
@@ -114,8 +114,9 @@ appointment_url = ""
 # Contact links
 #   Set to `[]` to disable, or comment out unwanted lines with a hash `#`.
 contact_links = [
-  {icon = "twitter", icon_pack = "fab", name = "DM Me", link = "https://twitter.com/danehkar"},
-  {icon = "skype", icon_pack = "fab", name = "Skype Me", link = "skype:ashkbiz?call"},
+  {icon = "globe", icon_pack = "fas", name = "Main Academic Website", link = "https://danehkar.net/"},
+  {icon = "linkedin", icon_pack = "fab", name = "LinkedIn", link = "https://www.linkedin.com/in/danehkar/"},
+  {icon = "twitter", icon_pack = "fab", name = "X (Twitter)", link = "https://x.com/danehkar"},
   # {icon = "keybase", icon_pack = "fab", name = "Chat on Keybase", link = "https://keybase.io/"},
   # {icon = "comments", icon_pack = "fas", name = "Discuss on Forum", link = "https://discourse.gohugo.io"},
   # {icon = "telegram", icon_pack = "fab", name = "Telegram Me", link = "https://telegram.me/@Telegram"},
@@ -129,7 +130,7 @@ contact_links = [
 sharing_image = ""
 
 # Twitter username (without @). Used when a visitor shares your site on Twitter.
-twitter = ""
+twitter = "danehkar"
 
 ############################
 ## Regional Settings
@@ -282,7 +283,7 @@ plugins_js  = []
 ## Content Management System
 ############################
 [cms]
-  branch = "master"
+  branch = "main"
   local_backend = false
 
 ############################

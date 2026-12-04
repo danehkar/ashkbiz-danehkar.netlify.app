@@ -14,14 +14,16 @@ organizations:
   url: https://sti.usra.edu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include observational and theoretical astrophysics.
+bio: Observational, theoretical, and computational astrophysics, scientific software, and AI for astronomy.
 
 # Interests to show in About widget
 interests:
-- Superwinds from Starburst
-- Black Hole Astrophysics
-- Ultra-fast Outflows in AGN
-- Nebular Astrophysics
+- Black Holes and Active Galactic Nuclei
+- High-Energy Astrophysics
+- Galactic Feedback and Superwinds
+- Nebular Astrophysics and Ionized Gas
+- Computational and Theoretical Astrophysics
+- Scientific Computing and AI for Astronomy
 
 # Education to show in About widget
 education:
@@ -32,7 +34,7 @@ education:
   - course: MS Plasma Physics
     institution: Queen's University Belfast
     year: 2009
-  - course: MS Computational Electrical Eng.
+  - course: MS Computational Electrical Engineering
     institution: University of Rostock
     year: 2007
 
@@ -41,12 +43,21 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
+- icon: globe
+  icon_pack: fas
+  link: https://danehkar.net/
+- icon: orcid
+  icon_pack: ai
+  link: https://orcid.org/0000-0003-4552-5997
+- icon: cv
+  icon_pack: ai
+  link: https://danehkar.net/cv/
 - icon: envelope
   icon_pack: fas
   link: '/#contact'
 - icon: twitter
   icon_pack: fab
-  link: https://twitter.com/danehkar
+  link: https://x.com/danehkar
 - icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
   icon_pack: fas
   link: https://scholar.google.com/citations?user=a2LX8coAAAAJ
@@ -71,8 +82,8 @@ email: ""
 highlight_name: false
 ---
 
-Ashkbiz Danehkar is a Scientist (Astronomy) at the Universities Space Research Association (USRA)'s Science and Technology Institute (STI). His research interests include observational and theoretical astrophysics of ionized nebulae, symbiotics, AGN, and starbursts, using multi-wavelength optical, UV and X-ray spectroscopic and imaging observations.
+Ashkbiz Danehkar is a Scientist (Astronomy) at the Science and Technology Institute (STI) of the Universities Space Research Association (USRA) in Huntsville, Alabama. His research spans observational, theoretical, and computational astrophysics, with an emphasis on black hole accretion, active galactic nuclei, accreting compact objects, galactic feedback, and the interstellar medium.
 
-To perform his research, he uses plasma diagnostics, abundance analysis, photoionization modeling, hydrodynamic simulations, and 3D morpho-kinematic modeling.
+His work combines multiwavelength spectroscopy and imaging, hydrodynamic simulations, photoionization modeling, plasma diagnostics, three-dimensional morpho-kinematic modeling, and Bayesian analysis. Recent research includes the BlackHoleWeather collaboration, open-source scientific software, AI-assisted modernization of astrophysical simulation codes, and the development and evaluation of AI agents for astronomical data discovery.
 
-<!--- {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/resume.pdf" "newtab" >}}resumé{{< /staticref >}}. -->
+For a comprehensive research profile, publications, teaching activities, and curriculum vitae, visit his [main academic website](https://danehkar.net/).
