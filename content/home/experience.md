@@ -28,7 +28,7 @@ experience:
     location: Huntsville, AL
     date_start: '2025-06-01'
     date_end: ''
-    description: Computational astrophysics, scientific software development, AI-assisted modernization of astrophysical codes, and development and evaluation of astronomical AI agents in support of NASA IMPACT.
+    description: Computational astrophysics, scientific software development, AI-assisted modernization of astrophysical codes, and development and evaluation of astronomical AI agents in support of NASA's ODSI.
     
   - title: Research Scientist
     company: Eureka Scientific

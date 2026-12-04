@@ -18,12 +18,12 @@ bio: Observational, theoretical, and computational astrophysics, scientific soft
 
 # Interests to show in About widget
 interests:
-- Black Holes and Active Galactic Nuclei
+- Black Holes and AGN
 - High-Energy Astrophysics
-- Galactic Feedback and Superwinds
-- Nebular Astrophysics and Ionized Gas
-- Computational and Theoretical Astrophysics
-- Scientific Computing and AI for Astronomy
+- Galactic Superwinds
+- Nebular Astrophysics
+- Computational Astrophysics
+- Scientific Computing
 
 # Education to show in About widget
 education:
@@ -49,15 +49,15 @@ social:
 - icon: orcid
   icon_pack: ai
   link: https://orcid.org/0000-0003-4552-5997
-- icon: cv
-  icon_pack: ai
-  link: https://danehkar.net/cv/
-- icon: envelope
-  icon_pack: fas
-  link: '/#contact'
-- icon: twitter
-  icon_pack: fab
-  link: https://x.com/danehkar
+#- icon: cv
+#  icon_pack: ai
+#  link: https://danehkar.net/cv/
+#- icon: envelope
+#  icon_pack: fas
+#  link: '/#contact'
+# - icon: twitter
+#  icon_pack: fab
+#  link: https://x.com/danehkar
 - icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
   icon_pack: fas
   link: https://scholar.google.com/citations?user=a2LX8coAAAAJ
