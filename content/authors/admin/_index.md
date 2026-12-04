@@ -84,6 +84,6 @@ highlight_name: false
 
 Ashkbiz Danehkar is a Scientist (Astronomy) at the Science and Technology Institute (STI) of the Universities Space Research Association (USRA) in Huntsville, Alabama. His research spans observational, theoretical, and computational astrophysics, with an emphasis on black hole accretion, active galactic nuclei, accreting compact objects, galactic feedback, and the interstellar medium.
 
-His work combines multiwavelength spectroscopy and imaging, hydrodynamic simulations, photoionization modeling, plasma diagnostics, three-dimensional morpho-kinematic modeling, and Bayesian analysis. Recent research includes the BlackHoleWeather collaboration, open-source scientific software, AI-assisted modernization of astrophysical simulation codes, and the development and evaluation of AI agents for astronomical data discovery.
+His work combines multiwavelength spectroscopy and imaging, hydrodynamic simulations, photoionization modeling, plasma diagnostics, three-dimensional morpho-kinematic modeling, and Bayesian analysis. Recent research includes AI-assisted modernization of astrophysical simulation codes and the development and evaluation of AI agents for astronomical data discovery.
 
 For a comprehensive research profile, publications, teaching activities, and curriculum vitae, visit his [main academic website](https://danehkar.net/).
