@@ -11,10 +11,12 @@ design:
 
 Selected software projects in computational astrophysics, atomic spectroscopy, and astronomical data discovery:
 
-- [xstar-tools](https://github.com/xstar-tools/xstar-tools) — Modernization of the XSTAR photoionization code. [Documentation](https://xstar-tools.readthedocs.io/).
+- [xstar-tools](https://github.com/xstar-tools/xstar-tools) — Modernization of the XSTAR photoionization code. 
+# [Documentation](https://xstar-tools.readthedocs.io/).
 - [chianti-tools](https://github.com/chianti-tools/chianti-tools) — Tools for CHIANTI atomic data and plasma diagnostics.
-- [AstroAKD](https://huggingface.co/spaces/ai-agents-for-science/astro-data-search-agent) — collaborative MCP-based agent for natural-language discovery of astronomical data.
-- [AstroAKD-Bench](https://github.com/NASA-IMPACT/astroakd-bench/) — benchmarking of astronomical AI agents and archive queries.
+#- [AstroAKD](https://huggingface.co/spaces/ai-agents-for-science/astro-data-search-agent) — collaborative MCP-based agent for natural-language discovery of astronomical data.
+- [AstroAKD-Bench](https://github.com/NASA-IMPACT/astroakd-bench/) — benchmarking of astronomical AI agents.
+# and archive queries.
 - [MPI_XSTAR](https://github.com/xstarkit/MPI_XSTAR) — MPI-based parallel execution of the XSTAR photoionization.
 - [AtomNeb](https://github.com/atomneb/AtomNeb-py) — atomic data for ionized nebulae.
 - [pyEQUIB](https://github.com/equib/pyEQUIB) and [proEQUIB](https://github.com/equib/proEQUIB) — plasma diagnostics and abundance analysis.
