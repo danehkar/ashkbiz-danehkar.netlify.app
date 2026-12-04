@@ -34,7 +34,7 @@ education:
   - course: MS Plasma Physics
     institution: Queen's University Belfast
     year: 2009
-  - course: MS Computational Electrical Engineering
+  - course: MS Computational Engineering
     institution: University of Rostock
     year: 2007
 
