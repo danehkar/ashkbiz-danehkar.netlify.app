@@ -10,10 +10,10 @@
   url = "#experience"
   weight = 20
 
-[[main]]
-  name = "Research"
-  url = "https://danehkar.net/research/"
-  weight = 30
+#[[main]]
+#  name = "Research"
+#  url = "https://danehkar.net/research/"
+#  weight = 30
 
 [[main]]
   name = "Software"
@@ -30,10 +30,10 @@
   url = "#talks"
   weight = 60
 
-[[main]]
-  name = "CV"
-  url = "https://danehkar.net/cv/"
-  weight = 70
+#[[main]]
+#  name = "CV"
+#  url = "https://danehkar.net/cv/"
+#  weight = 70
 
 [[main]]
   name = "Contact"
